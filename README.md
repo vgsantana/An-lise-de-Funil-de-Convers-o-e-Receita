@@ -45,6 +45,9 @@ Looker Studio (visualização e dashboard)
 
 Análise Exploratória de Dados (EDA)
 
+# 🔗 Link do Dashboard
+https://lookerstudio.google.com/u/0/reporting/8d4cad91-2da2-4833-83d4-662daf023136/page/qzCoF
+
 # 📈 Estrutura do Dashboard
 1️⃣ Visão Geral
 
